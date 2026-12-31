@@ -76,16 +76,6 @@ Light, monochrome and quiet, so the work stands out.
 | Email | Resend |
 | Hosting and monitoring | Vercel, Sentry |
 
-## Repositories
-
-Most active code, including Noctra Ops, is private. These public repositories are earlier standalone tools whose features are moving into Noctra Ops:
-
-- [`noctra-crm`](https://github.com/Noctra-Studio/noctra-crm): client management
-- [`noctra-discovery`](https://github.com/Noctra-Studio/noctra-discovery): brand discovery forms
-- [`noctra-proposals`](https://github.com/Noctra-Studio/noctra-proposals): proposals and contracts
-- [`noctra-social-media-tool`](https://github.com/Noctra-Studio/noctra-social-media-tool): social content
-- [`noctra-seo`](https://github.com/Noctra-Studio/noctra-seo): site audits
-
 ---
 
 <div align="center">
